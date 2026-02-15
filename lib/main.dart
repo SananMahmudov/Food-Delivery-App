@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:food_app/ui/splash_page/splash_page.dart';
+import 'package:food_app/ui/splash_page/splash_page_provider.dart';
 import 'package:food_app/utils/constants/app_colors.dart';
 
 void main() {
@@ -20,7 +22,10 @@ class MyApp extends StatelessWidget {
           backgroundColor: AppColors.white,
         ),
       ),
-      home: const SplashPage(),
+      home: ChangeNotifierProvider(
+        create: (context) => SplashPageProvider(),
+        child: SplashPage(),
+      ),
     );
   }
 }
