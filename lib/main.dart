@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:food_app/core/theme/app_theme.dart';
-import 'package:provider/provider.dart';
-import 'package:food_app/presentation/splash_page/splash_page.dart';
-import 'package:food_app/presentation/splash_page/splash_page_provider.dart';
+import 'package:food_app/app/app.dart';
+import 'package:get_storage/get_storage.dart';
 
-
-void main() {
+void main() async {
+  await GetStorage.init();
   runApp(const MyApp());
 }
 
@@ -14,13 +12,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.lightTheme,
-      home: ChangeNotifierProvider(
-        create: (context) => SplashPageProvider(),
-        child: SplashPage(),
-      ),
-    );
+    return App();
   }
 }

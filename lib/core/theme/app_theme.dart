@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:food_app/core/constants/app_colors.dart';
+import 'package:food_app/shared/constants/app_colors.dart';
 
 class AppTheme {
   static ThemeData get lightTheme {
@@ -7,9 +7,9 @@ class AppTheme {
       scaffoldBackgroundColor: Colors.white,
       appBarTheme: const AppBarTheme(
         scrolledUnderElevation: 0,
-        backgroundColor: AppColors.white, // Используем твой AppColors
+        backgroundColor: AppColors.white, 
       ),
-      // Здесь можно добавить настройки текста, кнопок и т.д.
+      
     );
   }
 }
