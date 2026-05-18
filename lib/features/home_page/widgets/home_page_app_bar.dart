@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:food_app/features/home_page/widgets/menu_icon.dart';
 import 'package:food_app/features/home_page/widgets/shopping_button.dart';
+import 'package:food_app/features/network_audio_screen/presentation/network_audio_screen.dart';
+import 'package:food_app/features/network_video_screen/presentation/network_video_screen.dart';
 import 'package:food_app/features/profile_page/presentation/profile_page.dart';
 import 'package:food_app/shared/constants/app_colors.dart';
 import 'package:food_app/shared/constants/app_texts.dart';
+import 'package:go_router/go_router.dart';
 
 class HomePageAppBar extends StatelessWidget implements PreferredSizeWidget {
   const HomePageAppBar({super.key});
@@ -22,10 +25,11 @@ class HomePageAppBar extends StatelessWidget implements PreferredSizeWidget {
           children: [
             MenuIcon(
               onPressed: () {
-                Navigator.pushReplacement(
-                  context,
-                  MaterialPageRoute(builder: (_) => const ProfilePage()),
-                );
+                context.go('/profile');
+                // Navigator.pushReplacement(
+                //   context,
+                //   MaterialPageRoute(builder: (_) => const ProfilePage()),
+                // );
               },
             ),
             const SizedBox(width: 18),
@@ -58,7 +62,17 @@ class HomePageAppBar extends StatelessWidget implements PreferredSizeWidget {
               ],
             ),
             Spacer(),
-            ShoppingButton(),
+            GestureDetector(
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const NetworkAudioScreen(),
+                  ),
+                );
+              },
+              child: ShoppingButton(),
+            ),
           ],
         ),
       ),

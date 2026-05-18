@@ -36,12 +36,16 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_svg: ^2.2.3
   smooth_page_indicator: ^2.0.1
-  dio: ^5.9.0
+  dio: ^5.9.2
   flutter_otp_text_field: ^1.5.1+1
   provider: ^6.1.2
   bloc: ^9.2.0
   flutter_bloc: ^9.1.1
   get_storage: ^2.1.1
+  video_player: ^2.11.1
+  just_audio: ^0.10.5
+  go_router: ^17.2.3
+  freezed: ^3.2.5
 
 dev_dependencies:
   flutter_test:

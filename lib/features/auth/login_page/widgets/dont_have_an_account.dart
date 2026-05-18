@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:food_app/features/auth/sign_up_page/presentation/sign_up_page.dart';
 import 'package:food_app/shared/constants/app_colors.dart';
 import 'package:food_app/shared/constants/app_texts.dart';
+import 'package:go_router/go_router.dart';
 
 class DontHaveAnAccount extends StatelessWidget {
   const DontHaveAnAccount({super.key});
@@ -22,10 +23,7 @@ class DontHaveAnAccount extends StatelessWidget {
         SizedBox(width: 10),
         TextButton(
           onPressed: () {
-            Navigator.pushReplacement(
-              context,
-              MaterialPageRoute(builder: (_) => const SignUpPage()),
-            );
+            context.go('/signup');
           },
           child: Text(
             AppTexts.signUp,

@@ -7,8 +7,8 @@ import 'package:food_app/shared/widgets/primary_button.dart';
 import 'package:food_app/shared/constants/app_colors.dart';
 import 'package:food_app/shared/constants/app_texts.dart';
 
-class EmailVetificationPage extends StatelessWidget {
-  const EmailVetificationPage({super.key});
+class EmailVerificationPage extends StatelessWidget {
+  const EmailVerificationPage({super.key});
 
   @override
   Widget build(BuildContext context) {

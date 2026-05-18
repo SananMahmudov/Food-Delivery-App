@@ -6,6 +6,7 @@ import 'package:food_app/shared/widgets/primary_button.dart';
 import 'package:food_app/features/onboarding_page/widgets/skip_button.dart';
 import 'package:food_app/shared/constants/app_texts.dart';
 import 'package:get_storage/get_storage.dart';
+import 'package:go_router/go_router.dart';
 
 class OnBoardingPage extends StatefulWidget {
   const OnBoardingPage({super.key});
@@ -81,10 +82,7 @@ class _OnBoardingPageState extends State<OnBoardingPage> {
                     );
                   } else {
                     GetStorage().write('isFirstTime', false);
-                    Navigator.pushReplacement(
-                      context,
-                      MaterialPageRoute(builder: (_) => const LoginPage()),
-                    );
+                    context.go('/login');
                   }
                 },
               ),

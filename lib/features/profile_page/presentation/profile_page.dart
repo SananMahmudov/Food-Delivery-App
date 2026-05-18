@@ -6,6 +6,7 @@ import 'package:food_app/features/profile_page/widgets/profile_info.dart';
 import 'package:food_app/features/profile_page/widgets/profile_page_app_bar.dart';
 import 'package:food_app/shared/constants/app_colors.dart';
 import 'package:food_app/shared/constants/app_texts.dart';
+import 'package:go_router/go_router.dart';
 
 class ProfilePage extends StatelessWidget {
   const ProfilePage({super.key});
@@ -31,12 +32,7 @@ class ProfilePage extends StatelessWidget {
                   children: [
                     GestureDetector(
                       onTap: () {
-                        Navigator.pushReplacement(
-                          context,
-                          MaterialPageRoute(
-                            builder: (_) => const PersonalInfoPage(),
-                          ),
-                        );
+                       context.go('/personal_info');
                       },
                       child: ProfileFunctions(
                         icon: Icon(Icons.person),

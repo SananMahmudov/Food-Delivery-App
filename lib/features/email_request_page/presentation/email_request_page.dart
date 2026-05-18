@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:food_app/features/email_verification_page/presentation/email_vetification_page.dart';
+import 'package:food_app/features/email_verification_page/presentation/email_verification_page.dart';
 import 'package:food_app/features/auth/login_page/widgets/email_field.dart';
 import 'package:food_app/features/auth/login_page/widgets/login_bg.dart';
 import 'package:food_app/features/auth/login_page/widgets/login_title.dart';

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:food_app/features/home_page/cubit/cubit/ad_cubit.dart';
+import 'package:food_app/features/home_page/cubit/cubit/home_cubit.dart';
 import 'package:food_app/shared/constants/app_texts.dart';
 
 class AdContent extends StatefulWidget {
   const AdContent({super.key, required this.adCubit});
-  final AdCubit adCubit;
+  final HomeCubit adCubit;
   @override
   State<AdContent> createState() => _AdContentState();
 }
